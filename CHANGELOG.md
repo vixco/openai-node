@@ -1,5 +1,13 @@
 # Changelog
 
+## 6.39.1 (2026-05-22)
+
+Full Changelog: [v6.39.0...v6.39.1](https://github.com/openai/openai-node/compare/v6.39.0...v6.39.1)
+
+### Bug Fixes
+
+* treat text/plan with format: binary as raw upload ([4713f9d](https://github.com/openai/openai-node/commit/4713f9d310647666290792b4f59053b8449d3b2c))
+
 ## 6.39.0 (2026-05-21)
 
 Full Changelog: [v6.38.0...v6.39.0](https://github.com/openai/openai-node/compare/v6.38.0...v6.39.0)
